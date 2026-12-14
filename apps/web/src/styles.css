@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Overwritten at runtime by core/branding.ts */
+  --brand-primary: 31 42 68;
+  --brand-accent: 37 99 235;
+  --brand-accent-raw: 37 99 235;
+  --brand-primary-contrast: 255 255 255;
+  --brand-accent-contrast: 255 255 255;
+}
+
+html:lang(bn) body {
+  line-height: 1.65; /* Bangla conjuncts need extra leading */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

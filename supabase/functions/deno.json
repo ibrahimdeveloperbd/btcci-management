@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "test": "deno test --allow-env --no-prompt _shared/",
+    "check": "deno check provision-tenant/index.ts invite-user/index.ts reissue-owner-invitation/index.ts _shared/shared_test.ts",
+    "lint": "deno lint"
+  },
+  "lint": {
+    "rules": { "tags": ["recommended"] }
+  },
+  "fmt": {
+    "lineWidth": 120
+  }
+}
