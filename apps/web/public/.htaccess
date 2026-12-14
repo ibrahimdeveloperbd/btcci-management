@@ -19,8 +19,8 @@ RewriteRule ^ index.html [L]
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  # Replace YOUR_PROJECT_REF before deploying.
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://YOUR_PROJECT_REF.supabase.co; connect-src 'self' https://YOUR_PROJECT_REF.supabase.co wss://YOUR_PROJECT_REF.supabase.co; font-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+  # Replace dsofylxkiitjhdgwjzdb before deploying.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://dsofylxkiitjhdgwjzdb.supabase.co; connect-src 'self' https://dsofylxkiitjhdgwjzdb.supabase.co wss://dsofylxkiitjhdgwjzdb.supabase.co; font-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
   <FilesMatch "\.(js|css|woff2?|svg|png|jpg|webp)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
