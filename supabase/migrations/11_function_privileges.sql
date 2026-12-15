@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0950 Function privileges. PostgreSQL grants EXECUTE to PUBLIC on every new
+-- 11 Function privileges. PostgreSQL grants EXECUTE to PUBLIC on every new
 -- function; per-schema default privileges cannot remove that. So this final
 -- migration revokes everything and grants back an explicit allow-list.
 -- Add every new API function here; 01_conventions checks nothing internal leaks.

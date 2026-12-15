@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0100 Foundation: schemas, privileges baseline, shared trigger functions.
+-- 01 Foundation: schemas, privileges baseline, shared trigger functions.
 -- Ownership classes and conventions: docs/architecture (section 6 and 7).
 -- =============================================================================
 
@@ -29,7 +29,7 @@ alter default privileges in schema private revoke execute on functions from publ
 alter default privileges in schema audit revoke execute on functions from public, anon, authenticated;
 alter default privileges in schema app revoke execute on functions from public;
 
--- Tables are not accessible by default; each table grants explicitly (see 0800).
+-- Tables are not accessible by default; each table grants explicitly (see 09_rls_and_grants).
 alter default privileges in schema public revoke all on tables from anon, authenticated;
 alter default privileges in schema platform revoke all on tables from anon, authenticated;
 alter default privileges in schema audit revoke all on tables from anon, authenticated;

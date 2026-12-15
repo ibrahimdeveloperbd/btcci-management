@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0700 Tenant-side RPCs. Every state change in the identity, access and
+-- 07 Tenant-side RPCs. Every state change in the identity, access and
 -- configuration domain goes through one of these SECURITY DEFINER functions.
 -- Each one: authenticates, resolves the tenant from the JWT, checks
 -- permission and access mode, validates, writes, audits.
@@ -658,4 +658,4 @@ grant execute on function
   public.approve_support_session(uuid), public.deny_support_session(uuid)
   to authenticated;
 grant execute on function public.resolve_tenant_branding(text) to anon, authenticated;
--- Execute grants: see 20261214000950_function_privileges.sql
+-- Execute grants: see 11_function_privileges.sql

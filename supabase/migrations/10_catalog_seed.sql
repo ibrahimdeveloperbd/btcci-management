@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0900 Catalog seed: modules, features, permissions, platform roles,
+-- 10 Catalog seed: modules, features, permissions, platform roles,
 -- configuration definitions, the "chamber of commerce" tenant template and an
 -- internal pilot plan. These are product definitions (code), not tenant data.
 -- =============================================================================

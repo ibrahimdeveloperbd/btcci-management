@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0300 Identity and access: profiles, tenant memberships, roles, permissions,
+-- 03 Identity and access: profiles, tenant memberships, roles, permissions,
 -- effective permissions, invitations, active tenant.
 -- =============================================================================
 

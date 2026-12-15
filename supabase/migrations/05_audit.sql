@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0500 Audit: append-only, hash-chained tenant and platform audit logs.
+-- 05 Audit: append-only, hash-chained tenant and platform audit logs.
 -- =============================================================================
 
 create table audit.audit_logs (

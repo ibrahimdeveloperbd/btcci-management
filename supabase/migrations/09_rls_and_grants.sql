@@ -1,10 +1,10 @@
 -- =============================================================================
--- 0800 Row-level security policies and table privileges.
+-- 09 Row-level security policies and table privileges.
 --
 -- Pattern: the API roles get SELECT only where a policy allows it, and
--- (almost) no INSERT/UPDATE/DELETE: writes go through the RPCs in 0700/0750.
+-- (almost) no INSERT/UPDATE/DELETE: writes go through the RPCs in 07 and 08.
 -- Exceptions: a user's own profile fields and own preferences.
--- RLS is ENABLED on every table (0100 apply_table_standards). It is not
+-- RLS is ENABLED on every table (01 apply_table_standards). It is not
 -- FORCED, so SECURITY DEFINER RPCs (owned by the migration role) can write
 -- after doing their own explicit checks.
 -- =============================================================================

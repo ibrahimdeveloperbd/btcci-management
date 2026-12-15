@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0400 Security helpers used by every RLS policy and RPC, and the Supabase
+-- 04 Security helpers used by every RLS policy and RPC, and the Supabase
 -- custom access token hook that places the active tenant in the JWT.
 --
 -- Rule: the JWT says which tenant the session is acting for; the tables say

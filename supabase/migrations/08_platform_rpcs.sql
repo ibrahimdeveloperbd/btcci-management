@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0750 Platform (control plane) RPCs: provisioning, lifecycle, support access.
+-- 08 Platform (control plane) RPCs: provisioning, lifecycle, support access.
 -- =============================================================================
 
 create or replace function private.apply_tenant_template(p_tenant uuid, p_payload jsonb) returns void
@@ -318,4 +318,4 @@ begin
 end;
 $$;
 
--- Execute grants: see 20261214000950_function_privileges.sql
+-- Execute grants: see 11_function_privileges.sql

@@ -1,5 +1,5 @@
 -- =============================================================================
--- 0200 Global catalogs (class G) and platform control plane (class P / TP).
+-- 02 Global catalogs (class G) and platform control plane (class P / TP).
 -- =============================================================================
 
 -- ------------------------------------------------------------ global catalogs
