@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply text-navy-800 bg-paper font-sans; }
+  h1, h2, h3, .font-display { @apply font-serif tracking-tight; }
+  :focus-visible { @apply outline-none ring-2 ring-gold-400 ring-offset-2; }
+  [lang="bn"] body { font-family: "Hind Siliguri", Inter, system-ui, sans-serif; }
+}
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-navy-500; }
+  .input { @apply block w-full rounded-md border border-navy-200 bg-white px-3 py-2 text-sm text-navy-800 placeholder:text-navy-300 focus:border-gold-400 focus:ring-2 focus:ring-gold-200 disabled:bg-navy-50; }
+  .card { @apply rounded-xl border border-navy-100 bg-white shadow-card; }
+  .gold-rule { @apply h-px w-16 bg-gold-500; }
+  .prose-btcci p { @apply mb-4 leading-relaxed; }
+  .prose-btcci h2 { @apply mb-3 mt-6 text-2xl font-semibold; }
+  .prose-btcci ul { @apply mb-4 list-disc pl-6; }
+  .prose-btcci a { @apply text-gold-600 underline; }
+}
+@media print {
+  .no-print { display: none !important; }
+}
